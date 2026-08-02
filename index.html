@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiva Shankar Jalli — Aadhaar Seva Kendra, Gandhasiri</title>
+<meta name="description" content="Trusted Aadhaar enrollment, updates and biometric services in Gandhasiri, Mudhigonda Mandal, Khammam District. Walk in or call 93916 50805.">
+<meta name="theme-color" content="#080d18">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ============ TOKENS ============ */
+  :root{
+    --ink:        #080d18;
+    --ink-2:      #0e1730;
+    --indigo:     #131e3f;
+    --indigo-2:   #1a2b57;
+    --paper:      #f5f6fa;
+    --paper-2:    #eceef5;
+    --saffron:    #e8672c;
+    --saffron-2:  #ffb347;
+    --green:      #16915c;
+    --green-2:    #0d5c3b;
+    --ink-text:   #0d1220;
+    --muted:      #5b6172;
+    --muted-lt:   #8b93a8;
+    --line:       rgba(255,255,255,0.12);
+    --line-dark:  rgba(10,15,30,0.08);
+    --glass:      rgba(255,255,255,0.06);
+    --glass-lt:   rgba(255,255,255,0.55);
+    --ease:       cubic-bezier(.16,.84,.32,1);
+    --ease-soft:  cubic-bezier(.22,.61,.36,1);
+    --shadow-lg:  0 30px 80px -20px rgba(4,8,20,0.55);
+    --shadow-md:  0 16px 40px -14px rgba(4,8,20,0.35);
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *,*::before,*::after{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+  }
+
+  body{
+    margin:0;
+    font-family:'Inter',system-ui,sans-serif;
+    color:var(--ink-text);
+    background:var(--paper);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{ font-family:'Sora',system-ui,sans-serif; margin:0; letter-spacing:-0.02em; }
+  p{ margin:0; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ margin:0; padding:0; list-style:none; }
+  img{ max-width:100%; display:block; }
+  .tel{ font-variant-numeric:tabular-nums; }
+  .te{ font-family:'Noto Sans Telugu','Inter',sans-serif; }
+
+  :focus-visible{ outline:2.5px solid var(--saffron-2); outline-offset:3px; border-radius:4px; }
+
+  .wrap{ max-width:1180px; margin:0 auto; padding-inline:clamp(20px,5vw,48px); }
+  .visually-hidden{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--saffron);
+  }
+  .eyebrow::before{
+    content:""; width:7px; height:7px; border-radius:50%;
+    background:linear-gradient(135deg,var(--saffron-2),var(--saffron));
+    box-shadow:0 0 0 3px rgba(232,103,44,0.18);
+  }
+  section[data-light] .eyebrow{ color:var(--saffron); }
+
+  /* ============ SKIP LINK ============ */
+  .skip-link{
+    position:fixed; top:-60px; left:16px; z-index:999;
+    background:var(--ink); color:#fff; padding:10px 18px; border-radius:8px;
+    transition:top .25s var(--ease);
+  }
+  .skip-link:focus{ top:16px; }
+
+  /* ============ AMBIENT BACKGROUND (HERO) ============ */
+  .hero{
+    position:relative;
+    background:var(--ink);
+    color:#fff;
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .aurora{
+    position:absolute; inset:-20%;
+    z-index:0;
+    background:
+      radial-gradient(38% 42% at 78% 18%, rgba(232,103,44,0.38), transparent 60%),
+      radial-gradient(46% 50% at 12% 12%, rgba(22,145,92,0.30), transparent 60%),
+      radial-gradient(60% 60% at 50% 90%, rgba(26,43,87,0.55), transparent 65%);
+    filter:blur(40px) saturate(120%);
+    animation:auroraDrift 22s ease-in-out infinite alternate;
+    pointer-events:none;
+  }
+  @keyframes auroraDrift{
+    0%{ transform:translate3d(0,0,0) rotate(0deg) scale(1); }
+    100%{ transform:translate3d(2%,-3%,0) rotate(6deg) scale(1.08); }
+  }
+  .grain{
+    position:absolute; inset:0; z-index:1; opacity:0.05; mix-blend-mode:overlay; pointer-events:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* ============ NAV ============ */
+  .nav{
+    position:sticky; top:0; z-index:50;
+    padding:14px clamp(16px,4vw,40px);
+    display:flex; align-items:center; justify-content:space-between;
+    backdrop-filter:blur(18px) saturate(140%);
+    -webkit-backdrop-filter:blur(18px) saturate(140%);
+    background:rgba(8,13,24,0.55);
+    border-bottom:1px solid var(--line);
+    transition:background .3s var(--ease), padding .3s var(--ease);
+  }
+  .brand{ display:flex; align-items:center; gap:10px; font-family:'Sora',sans-serif; font-weight:700; font-size:15.5px; }
+  .brand-mark{
+    width:34px; height:34px; border-radius:10px;
+    background:conic-gradient(from 210deg, var(--saffron-2), var(--saffron) 35%, var(--green) 75%, var(--saffron-2));
+    display:grid; place-items:center; color:#0e1730; font-weight:800; font-size:13px;
+    box-shadow:0 6px 18px -6px rgba(232,103,44,0.7);
+    flex:none;
+  }
+  .brand-sub{ display:block; font-family:'Inter',sans-serif; font-weight:500; font-size:11.5px; color:var(--muted-lt); letter-spacing:0.02em; }
+  .nav-cta{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:9px 16px; border-radius:100px;
+    background:var(--glass); border:1px solid var(--line);
+    font-size:13.5px; font-weight:600; color:#fff;
+    backdrop-filter:blur(10px);
+    transition:transform .35s var(--ease), background .3s var(--ease), box-shadow .35s var(--ease);
+  }
+  .nav-cta:hover{ transform:translateY(-2px); background:rgba(255,255,255,0.12); box-shadow:0 10px 26px -10px rgba(232,103,44,0.5); }
+  .nav-cta svg{ width:15px; height:15px; }
+
+  /* ============ HERO CONTENT ============ */
+  .hero-inner{
+    position:relative; z-index:2;
+    display:grid; grid-template-columns:1.05fr 0.95fr; gap:clamp(24px,5vw,60px);
+    align-items:center;
+    padding-block:clamp(56px,9vw,108px) clamp(64px,10vw,120px);
+  }
+  @media (max-width:900px){ .hero-inner{ grid-template-columns:1fr; } }
+
+  .hero-tag{ margin-bottom:18px; }
+  .hero-tag span.te{ display:block; margin-top:6px; font-weight:500; font-size:14px; color:var(--saffron-2); opacity:0.9; }
+
+  .hero h1{
+    font-size:clamp(2.4rem,5.4vw,4.1rem);
+    line-height:1.03;
+    font-weight:800;
+    color:#fff;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg,var(--saffron-2),var(--saffron) 55%,#ffdca8);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero-sub{
+    margin-top:22px; max-width:46ch;
+    font-size:clamp(1rem,1.4vw,1.13rem); line-height:1.65;
+    color:#c4cadc;
+  }
+  .hero-actions{ margin-top:36px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:15px 26px; border-radius:100px;
+    font-family:'Sora',sans-serif; font-weight:600; font-size:14.5px;
+    transition:transform .4s var(--ease), box-shadow .4s var(--ease), filter .3s var(--ease);
+    cursor:pointer; border:none;
+  }
+  .btn-primary{
+    background:linear-gradient(120deg,var(--saffron-2),var(--saffron));
+    color:#1c0e02;
+    box-shadow:0 16px 40px -14px rgba(232,103,44,0.65);
+  }
+  .btn-primary:hover{ transform:translateY(-3px) scale(1.015); box-shadow:0 22px 48px -14px rgba(232,103,44,0.8); }
+  .btn-ghost{
+    background:rgba(255,255,255,0.06); color:#fff; border:1px solid var(--line);
+    backdrop-filter:blur(10px);
+  }
+  .btn-ghost:hover{ background:rgba(255,255,255,0.13); transform:translateY(-3px); }
+  .btn svg{ width:17px; height:17px; flex:none; }
+
+  .hero-meta{ margin-top:44px; display:flex; gap:28px; flex-wrap:wrap; }
+  .hero-meta div{ display:flex; flex-direction:column; gap:3px; }
+  .hero-meta .n{ font-family:'Sora',sans-serif; font-weight:700; font-size:1.35rem; color:#fff; }
+  .hero-meta .l{ font-size:12px; color:var(--muted-lt); letter-spacing:0.02em; }
+
+  /* ============ HERO 3D ID CARD ============ */
+  .stage{
+    position:relative; perspective:1500px;
+    display:flex; align-items:center; justify-content:center;
+    min-height:420px;
+  }
+  .rings{
+    position:absolute; width:min(92%,460px); aspect-ratio:1/1;
+    pointer-events:none;
+  }
+  .rings svg{ width:100%; height:100%; }
+  .ring{ fill:none; stroke-width:1.1; opacity:0.55; transform-origin:center; }
+  .ring.r1{ stroke:var(--saffron-2); animation:spin 26s linear infinite; }
+  .ring.r2{ stroke:var(--green); animation:spin 34s linear infinite reverse; opacity:0.4; }
+  .ring.r3{ stroke:#ffffff; opacity:0.18; animation:spin 44s linear infinite; }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+  .pulse-dot{
+    position:absolute; width:10px; height:10px; border-radius:50%;
+    background:var(--saffron-2); box-shadow:0 0 0 0 rgba(255,179,71,0.7);
+    animation:pulseDot 2.6s var(--ease-soft) infinite;
+    top:14%; left:78%;
+  }
+  @keyframes pulseDot{
+    0%{ box-shadow:0 0 0 0 rgba(255,179,71,0.55); }
+    70%{ box-shadow:0 0 0 16px rgba(255,179,71,0); }
+    100%{ box-shadow:0 0 0 0 rgba(255,179,71,0); }
+  }
+
+  .id-card{
+    position:relative; z-index:3;
+    width:min(88%,380px); aspect-ratio:1.55/1;
+    border-radius:22px;
+    background:linear-gradient(155deg,rgba(255,255,255,0.14),rgba(255,255,255,0.03));
+    border:1px solid rgba(255,255,255,0.22);
+    backdrop-filter:blur(22px) saturate(160%);
+    -webkit-backdrop-filter:blur(22px) saturate(160%);
+    box-shadow:var(--shadow-lg), inset 0 1px 0 rgba(255,255,255,0.3);
+    padding:22px 24px;
+    transform-style:preserve-3d;
+    transform:rotateX(var(--ry,8deg)) rotateY(var(--rx,-14deg));
+    transition:transform .5s var(--ease-soft);
+    color:#fff;
+    overflow:hidden;
+  }
+  .id-card::before{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,0.22) 48%,transparent 66%);
+    background-size:220% 100%; background-position:120% 0;
+    animation:sheen 5.5s var(--ease-soft) infinite;
+    mix-blend-mode:screen; pointer-events:none;
+  }
+  @keyframes sheen{
+    0%,60%{ background-position:120% 0; }
+    100%{ background-position:-40% 0; }
+  }
+  .id-top{ display:flex; align-items:center; justify-content:space-between; }
+  .id-top .aad{ display:flex; align-items:center; gap:8px; font-family:'Sora',sans-serif; font-weight:700; font-size:13px; letter-spacing:0.06em; }
+  .id-top .aad .swirl{ width:20px; height:20px; border-radius:50%; background:conic-gradient(from 0deg,var(--saffron-2),var(--saffron),var(--green),var(--saffron-2)); }
+  .id-chip{ width:34px; height:26px; border-radius:5px; background:linear-gradient(135deg,#ffe6b8,#e8672c); opacity:0.9; }
+
+  .id-mid{ display:flex; align-items:center; gap:16px; margin-top:20px; }
+  .id-photo{
+    width:64px; height:64px; border-radius:50%; overflow:hidden; flex:none;
+    border:2px solid rgba(255,255,255,0.5);
+    box-shadow:0 8px 18px -6px rgba(0,0,0,0.5);
+  }
+  .id-photo img{ width:100%; height:100%; object-fit:cover; }
+  .id-lines{ display:flex; flex-direction:column; gap:7px; flex:1; }
+  .id-lines .bar{ height:8px; border-radius:5px; background:rgba(255,255,255,0.28); }
+  .id-lines .bar.w1{ width:88%; } .id-lines .bar.w2{ width:64%; } .id-lines .bar.w3{ width:74%; }
+
+  .id-bottom{ margin-top:20px; display:flex; align-items:center; justify-content:space-between; }
+  .id-number{ font-family:'Sora',sans-serif; font-size:13px; letter-spacing:0.16em; color:#ffe6c2; font-weight:600; }
+  .id-qr{ width:30px; height:30px; border-radius:5px; background:repeating-conic-gradient(#fff 0 25%, transparent 0 50%); background-size:6px 6px; opacity:0.85; }
+
+  .fp-badge{
+    position:absolute; z-index:4; bottom:-18px; right:-14px;
+    width:74px; height:74px; border-radius:50%;
+    background:linear-gradient(155deg,rgba(255,255,255,0.16),rgba(255,255,255,0.04));
+    border:1px solid rgba(255,255,255,0.25);
+    backdrop-filter:blur(16px);
+    display:grid; place-items:center;
+    box-shadow:var(--shadow-md);
+  }
+  .fp-badge svg{ width:34px; height:34px; stroke:var(--saffron-2); }
+
+  /* ============ TRUST STRIP ============ */
+  .trust-strip{
+    position:relative; z-index:2;
+    border-top:1px solid var(--line);
+    background:rgba(255,255,255,0.02);
+  }
+  .trust-row{
+    display:flex; flex-wrap:wrap; gap:14px; justify-content:center;
+    padding:22px clamp(16px,4vw,40px);
+  }
+  .trust-chip{
+    display:flex; align-items:center; gap:9px;
+    padding:9px 18px; border-radius:100px;
+    background:var(--glass); border:1px solid var(--line);
+    font-size:13px; font-weight:600; color:#e6e9f2;
+    backdrop-filter:blur(10px);
+  }
+  .trust-chip svg{ width:15px; height:15px; stroke:var(--green); flex:none; }
+
+  /* ============ SCROLL REVEAL ============ */
+  .reveal{ opacity:0; transform:translateY(34px); transition:opacity .9s var(--ease), transform .9s var(--ease); will-change:transform, opacity; }
+  .reveal.in{ opacity:1; transform:translateY(0); }
+  .reveal-scale{ opacity:0; transform:scale(.94) translateY(20px); transition:opacity .8s var(--ease), transform .8s var(--ease); }
+  .reveal-scale.in{ opacity:1; transform:scale(1) translateY(0); }
+  .stagger > *{ transition-delay:calc(var(--i,0) * 70ms); }
+
+  /* ============ SECTION SHELL ============ */
+  section{ position:relative; }
+  section[data-light]{ background:var(--paper); color:var(--ink-text); }
+  section[data-dark]{ background:var(--ink); color:#fff; }
+  .section-pad{ padding-block:clamp(64px,10vw,128px); }
+  .section-head{ max-width:640px; margin-bottom:clamp(36px,6vw,64px); }
+  .section-head h2{ font-size:clamp(1.9rem,4vw,2.85rem); margin-top:14px; line-height:1.08; font-weight:750; }
+  .section-head p{ margin-top:16px; font-size:1.03rem; line-height:1.6; color:var(--muted); }
+  section[data-dark] .section-head p{ color:#aeb4c8; }
+
+  /* ============ SERVICES ============ */
+  .services-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:16px;
+  }
+  @media (max-width:940px){ .services-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:560px){ .services-grid{ grid-template-columns:1fr; } }
+
+  .svc-card{
+    position:relative; padding:26px 22px; border-radius:20px;
+    background:rgba(255,255,255,0.62);
+    border:1px solid rgba(10,15,30,0.06);
+    box-shadow:0 1px 0 rgba(255,255,255,0.7) inset, 0 18px 40px -26px rgba(10,15,30,0.25);
+    backdrop-filter:blur(14px);
+    transition:transform .5s var(--ease), box-shadow .5s var(--ease), background .4s var(--ease);
+    overflow:hidden;
+  }
+  .svc-card::after{
+    content:""; position:absolute; inset:0; border-radius:inherit; padding:1px;
+    background:linear-gradient(140deg,rgba(232,103,44,0.35),transparent 40%);
+    -webkit-mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite:xor; mask-composite:exclude;
+    opacity:0; transition:opacity .4s var(--ease);
+  }
+  .svc-card:hover{ transform:translateY(-6px); box-shadow:0 28px 56px -26px rgba(10,15,30,0.35); background:rgba(255,255,255,0.85); }
+  .svc-card:hover::after{ opacity:1; }
+  .svc-icon{
+    width:44px; height:44px; border-radius:13px; margin-bottom:16px;
+    display:grid; place-items:center;
+    background:linear-gradient(150deg,var(--saffron-2),var(--saffron));
+    box-shadow:0 10px 22px -10px rgba(232,103,44,0.6);
+  }
+  .svc-icon svg{ width:22px; height:22px; stroke:#1c0e02; }
+  .svc-card h3{ font-size:1.02rem; font-weight:650; line-height:1.3; }
+  .svc-card .te{ display:block; margin-top:6px; font-size:13px; color:var(--muted); font-weight:500; }
+  a.svc-card{ cursor:pointer; }
+  .svc-more{
+    display:inline-flex; align-items:center; gap:6px; margin-top:16px;
+    font-family:'Sora',sans-serif; font-size:12.5px; font-weight:700; color:var(--saffron);
+    transition:gap .3s var(--ease);
+  }
+  .svc-more svg{ width:13px; height:13px; stroke:var(--saffron); flex:none; transition:transform .35s var(--ease); }
+  .svc-card:hover .svc-more{ gap:10px; }
+  .svc-card:hover .svc-more svg{ transform:translateX(2px); }
+
+  /* ============ REQUIRED DOCUMENTS ============ */
+  .docs-intro-link{
+    display:inline-flex; align-items:center; gap:8px; margin-top:18px;
+    font-family:'Sora',sans-serif; font-size:13.5px; font-weight:650; color:var(--saffron);
+    padding:10px 18px; border-radius:100px; border:1px solid rgba(232,103,44,0.35);
+    background:rgba(232,103,44,0.06); transition:background .3s var(--ease), transform .3s var(--ease);
+  }
+  .docs-intro-link:hover{ background:rgba(232,103,44,0.12); transform:translateY(-2px); }
+  .docs-intro-link svg{ width:15px; height:15px; stroke:var(--saffron); flex:none; }
+
+  .docs-list{ display:flex; flex-direction:column; gap:14px; }
+  .doc-item{
+    scroll-margin-top:92px;
+    border-radius:18px; overflow:hidden;
+    background:rgba(255,255,255,0.05); border:1px solid var(--line);
+    transition:background .35s var(--ease), border-color .35s var(--ease);
+  }
+  .doc-item[open]{ background:rgba(255,255,255,0.085); border-color:rgba(255,179,71,0.3); }
+  .doc-item summary{
+    list-style:none; cursor:pointer; display:flex; align-items:center; gap:16px;
+    padding:22px 24px; -webkit-tap-highlight-color:transparent;
+  }
+  .doc-item summary::-webkit-details-marker{ display:none; }
+  .doc-num{
+    font-family:'Sora',sans-serif; font-weight:800; font-size:12px; color:var(--saffron-2);
+    width:36px; height:36px; border-radius:50%; flex:none;
+    background:rgba(255,255,255,0.06); border:1px solid var(--line);
+    display:grid; place-items:center;
+  }
+  .doc-title{ flex:1; font-family:'Sora',sans-serif; font-weight:650; font-size:1.02rem; color:#fff; }
+  .doc-title .te{ display:block; margin-top:5px; font-size:12.5px; color:var(--muted-lt); font-weight:500; }
+  .doc-chevron{ width:18px; height:18px; stroke:var(--muted-lt); flex:none; transition:transform .4s var(--ease), stroke .3s var(--ease); }
+  .doc-item[open] .doc-chevron{ transform:rotate(180deg); stroke:var(--saffron-2); }
+  .doc-body{ padding:0 24px 26px 76px; }
+  .doc-group + .doc-group{ margin-top:20px; }
+  .doc-group-title{ font-size:11.5px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--saffron-2); margin-bottom:10px; }
+  .doc-checklist{ display:flex; flex-direction:column; gap:9px; }
+  .doc-checklist li{ position:relative; padding-left:22px; font-size:14.5px; line-height:1.55; color:#dfe2ee; }
+  .doc-checklist li::before{ content:""; position:absolute; left:0; top:7px; width:7px; height:7px; border-radius:50%; background:var(--green); }
+  .doc-checklist li em{ font-style:normal; color:var(--muted-lt); }
+  .doc-note{ margin-top:12px; font-size:13px; color:var(--muted-lt); line-height:1.55; }
+  .doc-none{ font-size:14.5px; color:#dfe2ee; line-height:1.6; }
+  .doc-table{ width:100%; border-collapse:collapse; margin-top:2px; }
+  .doc-table th, .doc-table td{ text-align:left; padding:11px 12px 11px 0; font-size:14px; border-bottom:1px solid var(--line); color:#dfe2ee; }
+  .doc-table th{ color:var(--muted-lt); font-weight:700; font-size:11.5px; text-transform:uppercase; letter-spacing:0.05em; }
+  .doc-table tr:last-child td{ border-bottom:none; }
+  @media (max-width:600px){
+    .doc-body{ padding-left:24px; }
+    .doc-item summary{ padding:18px; gap:12px; }
+  }
+
+  /* ============ PROCESS ============ */
+  .process{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; }
+  @media (max-width:880px){ .process{ grid-template-columns:1fr; gap:28px; } }
+  .step{ position:relative; padding-right:26px; }
+  .step:not(:last-child)::after{
+    content:""; position:absolute; top:26px; right:0; width:100%; height:1px;
+    background:linear-gradient(90deg,var(--line),transparent);
+  }
+  @media (max-width:880px){ .step:not(:last-child)::after{ display:none; } }
+  .step-num{
+    font-family:'Sora',sans-serif; font-weight:800; font-size:13px;
+    color:var(--saffron-2); letter-spacing:0.06em;
+    display:inline-flex; align-items:center; justify-content:center;
+    width:52px; height:52px; border-radius:50%;
+    background:rgba(255,255,255,0.06); border:1px solid var(--line);
+    margin-bottom:20px;
+  }
+  .step h3{ font-size:1.08rem; color:#fff; font-weight:650; }
+  .step p{ margin-top:10px; font-size:14.5px; line-height:1.6; color:#aeb4c8; }
+
+  /* ============ ABOUT ============ */
+  .about-grid{ display:grid; grid-template-columns:0.85fr 1.15fr; gap:clamp(30px,6vw,72px); align-items:center; }
+  @media (max-width:880px){ .about-grid{ grid-template-columns:1fr; } }
+  .about-photo-wrap{ position:relative; }
+  .about-photo{
+    position:relative; border-radius:28px; overflow:hidden; aspect-ratio:1/1.02; max-width:400px;
+    box-shadow:var(--shadow-lg);
+    border:1px solid var(--line-dark);
+  }
+  .about-photo img{ width:100%; height:100%; object-fit:cover; }
+  .about-photo::after{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(200deg,rgba(232,103,44,0.18),transparent 45%);
+  }
+  .about-badge{
+    position:absolute; bottom:-22px; left:-22px;
+    padding:16px 20px; border-radius:18px;
+    background:rgba(255,255,255,0.7); backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.6);
+    box-shadow:var(--shadow-md);
+    display:flex; align-items:center; gap:12px;
+  }
+  @media (max-width:480px){ .about-badge{ left:0; bottom:-16px; padding:12px 16px; } }
+  .about-badge .n{ font-family:'Sora',sans-serif; font-weight:800; font-size:1.5rem; color:var(--green-2); }
+  .about-badge .l{ font-size:11.5px; color:var(--muted); font-weight:600; line-height:1.3; max-width:12ch; }
+
+  .about-copy h2{ font-size:clamp(1.9rem,3.6vw,2.6rem); font-weight:750; line-height:1.1; }
+  .about-copy .role{ margin-top:10px; font-weight:600; color:var(--saffron); font-size:14.5px; letter-spacing:0.01em; }
+  .about-copy p.lead{ margin-top:20px; font-size:1.05rem; line-height:1.7; color:var(--muted); max-width:56ch; }
+  .about-tagline{ margin-top:22px; font-size:1.02rem; font-weight:500; color:var(--ink-text); }
+  .about-list{ margin-top:28px; display:grid; grid-template-columns:1fr 1fr; gap:14px 22px; }
+  @media (max-width:520px){ .about-list{ grid-template-columns:1fr; } }
+  .about-list li{ display:flex; align-items:center; gap:10px; font-size:14px; font-weight:500; color:var(--ink-text); }
+  .about-list svg{ width:18px; height:18px; stroke:var(--green); flex:none; }
+
+  /* ============ CONTACT ============ */
+  .contact-panel{
+    position:relative; border-radius:28px; overflow:hidden;
+    background:linear-gradient(160deg,var(--indigo),var(--ink) 70%);
+    padding:clamp(32px,6vw,64px);
+    box-shadow:var(--shadow-lg);
+    isolation:isolate;
+  }
+  .contact-panel .aurora{ opacity:0.7; }
+  .contact-grid{ position:relative; z-index:2; display:grid; grid-template-columns:1.1fr 0.9fr; gap:clamp(28px,5vw,56px); }
+  @media (max-width:860px){ .contact-grid{ grid-template-columns:1fr; } }
+  .contact-copy h2{ color:#fff; font-size:clamp(1.8rem,3.4vw,2.4rem); font-weight:750; line-height:1.12; }
+  .contact-copy p{ margin-top:16px; color:#c4cadc; font-size:1rem; line-height:1.65; max-width:48ch; }
+  .contact-actions{ margin-top:30px; display:flex; flex-wrap:wrap; gap:14px; }
+
+  .contact-card{
+    border-radius:20px; padding:26px;
+    background:rgba(255,255,255,0.07); border:1px solid var(--line);
+    backdrop-filter:blur(16px);
+    display:flex; flex-direction:column; gap:20px;
+  }
+  .contact-row{ display:flex; gap:14px; align-items:flex-start; }
+  .contact-row .ic{
+    width:38px; height:38px; border-radius:11px; flex:none;
+    background:rgba(255,179,71,0.14); border:1px solid rgba(255,179,71,0.3);
+    display:grid; place-items:center;
+  }
+  .contact-row .ic svg{ width:18px; height:18px; stroke:var(--saffron-2); }
+  .contact-row .t{ font-size:11.5px; text-transform:uppercase; letter-spacing:0.09em; color:var(--muted-lt); font-weight:700; }
+  .contact-row .v{ margin-top:4px; font-size:15px; color:#fff; font-weight:600; line-height:1.5; }
+  .contact-row address{ font-style:normal; }
+  .map-pulse{ position:relative; width:11px; height:11px; }
+  .map-pulse::before, .map-pulse::after{
+    content:""; position:absolute; inset:0; border-radius:50%;
+  }
+  .map-pulse::before{ background:var(--saffron-2); }
+  .map-pulse::after{ border:1.5px solid var(--saffron-2); animation:mapPulse 2.2s var(--ease-soft) infinite; }
+  @keyframes mapPulse{ 0%{ transform:scale(1); opacity:0.9; } 100%{ transform:scale(3.2); opacity:0; } }
+
+  /* ============ FOOTER ============ */
+  footer{ background:var(--ink); color:#aeb4c8; padding-block:44px 32px; border-top:1px solid var(--line); }
+  .footer-inner{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:24px; align-items:center; }
+  .footer-brand{ display:flex; align-items:center; gap:10px; color:#fff; font-family:'Sora',sans-serif; font-weight:700; font-size:14.5px; }
+  .footer-links{ display:flex; gap:22px; flex-wrap:wrap; font-size:13.5px; }
+  .footer-links a{ transition:color .25s var(--ease); }
+  .footer-links a:hover{ color:#fff; }
+  .footer-bottom{ margin-top:30px; padding-top:22px; border-top:1px solid var(--line); font-size:12.5px; color:var(--muted-lt); text-align:center; }
+
+  ::selection{ background:var(--saffron); color:#fff; }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#main" class="brand" aria-label="Aadhaar Seva Kendra, Gandhasiri — home">
+    <span class="brand-mark" aria-hidden="true">SJ</span>
+    <span>
+      Shiva Shankar Jalli
+      <span class="brand-sub">Aadhaar Seva Kendra · Gandhasiri</span>
+    </span>
+  </a>
+  <a class="nav-cta" href="tel:+919391650805">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span class="tel">93916 50805</span>
+  </a>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" data-dark aria-labelledby="hero-heading">
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow hero-tag">Trusted · Affordable · Reliable
+          <span class="te">ఆధార్ సేవలు మీ దగ్గరే</span>
+        </p>
+        <h1 id="hero-heading">Your Aadhaar <em>Our Care</em></h1>
+        <p class="hero-sub">A dependable local center for every Aadhaar enrollment, correction and biometric update. No queues in the city, no confusion — just careful, professional service from someone your community already knows.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+919391650805">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call now — 93916 50805
+          </a>
+          <a class="btn btn-ghost" href="#services">
+            See all services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div><span class="n">8+</span><span class="l">Aadhaar services</span></div>
+          <div><span class="n">0–15</span><span class="l">Child Aadhaar covered</span></div>
+          <div><span class="n">Gandhasiri</span><span class="l">Mudhigonda Mandal, Khammam</span></div>
+        </div>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="rings" aria-hidden="true">
+          <svg viewBox="0 0 400 400">
+            <circle class="ring r1" cx="200" cy="200" r="150" stroke-dasharray="4 10"/>
+            <circle class="ring r2" cx="200" cy="200" r="120" stroke-dasharray="2 8"/>
+            <circle class="ring r3" cx="200" cy="200" r="180" stroke-dasharray="1 6"/>
+          </svg>
+        </div>
+        <span class="pulse-dot" aria-hidden="true"></span>
+
+        <div class="id-card" id="idCard">
+          <div class="id-top">
+            <span class="aad"><span class="swirl" aria-hidden="true"></span>Shiva Shankar Jalli</span>
+            <span class="id-chip" aria-hidden="true"></span>
+          </div>
+          <div class="id-mid">
+            <span class="id-photo"><img src="assets/operator-portrait.jpg" alt="" width="64" height="64" loading="lazy"></span>
+            <div class="id-lines" aria-hidden="true">
+              <span class="bar w1"></span>
+              <span class="bar w2"></span>
+              <span class="bar w3"></span>
+            </div>
+          </div>
+          <div class="id-bottom">
+            <span class="id-number">0000 1111 2222</span>
+            <span class="id-qr" aria-hidden="true"></span>
+          </div>
+          <div class="fp-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M12 11c0 3.5-.5 6.5-2 9M6 11c0-3.5 2.5-7 6-7s6 3.5 6 7c0 1-.1 2-.3 3M9 20c1-2 1.5-4 1.5-6.5S9.8 9 12 9s3.5 1.5 3.5 4c0 1.5-.3 3-.8 4.5M15 20c1.2-2.7 1.7-5 1.5-8"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust-strip">
+      <div class="trust-row">
+        <span class="trust-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Safe</span>
+        <span class="trust-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Secure</span>
+        <span class="trust-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Trusted by the community</span>
+        <span class="trust-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Document verification on-site</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" data-light aria-labelledby="services-heading">
+    <div class="wrap section-pad">
+      <div class="section-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-heading">Every Aadhaar need, handled at one counter.</h2>
+        <p>From a brand-new enrollment to a single-line correction — each service follows the same careful, document-verified process.</p>
+        <a class="docs-intro-link" href="#required-documents">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg>
+          Not sure what to bring? Check required documents
+        </a>
+      </div>
+
+      <div class="services-grid stagger">
+        <a class="svc-card reveal" style="--i:0" href="#req-new-enrollment">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span>
+          <h3>New Aadhaar Enrollment<span class="te">కొత్త ఆధార్ నమోదు</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc-card reveal" style="--i:1" href="#req-mobile-update">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+          <h3>Mobile Number Update<span class="te">మొబైల్ నంబర్ అప్‌డేట్</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc-card reveal" style="--i:2" href="#req-address-update">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></span>
+          <h3>Address Update<span class="te">చిరునామా మార్పు</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc-card reveal" style="--i:3" href="#req-name-correction">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3z"/><path d="M2 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="8" cy="7" r="4"/></svg></span>
+          <h3>Name Correction<span class="te">పేరు సవరణ</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc-card reveal" style="--i:4" href="#req-dob-update">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+          <h3>Date of Birth Update<span class="te">పుట్టిన తేదీ సవరణ</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc-card reveal" style="--i:5" href="#req-child-aadhaar">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><circle cx="17" cy="7" r="4"/><path d="M1 21v-2a4 4 0 0 1 4-4h2M23 21v-2a4 4 0 0 0-4-4h-2a4 4 0 0 0-4 4v2"/></svg></span>
+          <h3>Child Aadhaar (0–5 &amp; 5–15)<span class="te">పిల్లల ఆధార్</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc-card reveal" style="--i:6" href="#req-biometric-update">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 11c0 3.5-.5 6.5-2 9M6 11c0-3.5 2.5-7 6-7s6 3.5 6 7c0 1-.1 2-.3 3M9 20c1-2 1.5-4 1.5-6.5S9.8 9 12 9s3.5 1.5 3.5 4c0 1.5-.3 3-.8 4.5M15 20c1.2-2.7 1.7-5 1.5-8"/></svg></span>
+          <h3>Biometric Update<span class="te">బయోమెట్రిక్ అప్‌డేట్</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="svc-card reveal" style="--i:7" href="#req-document-verification">
+          <span class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg></span>
+          <h3>Document Verification<span class="te">డాక్యుమెంట్ వెరిఫికేషన్</span></h3>
+          <span class="svc-more">Required documents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REQUIRED DOCUMENTS ============ -->
+  <section id="required-documents" data-dark aria-labelledby="reqdocs-heading">
+    <div class="wrap section-pad">
+      <div class="section-head reveal">
+        <p class="eyebrow">Required documents</p>
+        <h2 id="reqdocs-heading">Know exactly what to bring — before you visit.</h2>
+        <p>Tap a service above, or expand any item below, for the exact document checklist used at the counter. No guesswork, no repeat trips.</p>
+      </div>
+
+      <div class="docs-list stagger">
+
+        <details class="doc-item reveal" id="req-new-enrollment" style="--i:0">
+          <summary>
+            <span class="doc-num" aria-hidden="true">01</span>
+            <span class="doc-title">New Aadhaar Enrollment<span class="te">కొత్త ఆధార్ నమోదు</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <div class="doc-group">
+              <p class="doc-group-title">0 – 5 years old</p>
+              <ul class="doc-checklist">
+                <li>Date of Birth Certificate</li>
+              </ul>
+              <p class="doc-note">Note: parents' details must match the Date of Birth Certificate.</p>
+            </div>
+            <div class="doc-group">
+              <p class="doc-group-title">5 – 10 years old</p>
+              <ul class="doc-checklist">
+                <li>Date of Birth Certificate, <em>or</em></li>
+                <li>Residency Certificate — for students studying at the school</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="doc-item reveal" id="req-mobile-update" style="--i:1">
+          <summary>
+            <span class="doc-num" aria-hidden="true">02</span>
+            <span class="doc-title">Mobile Number Update<span class="te">మొబైల్ నంబర్ అప్‌డేట్</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <p class="doc-none">No documents needed for a mobile number change.</p>
+          </div>
+        </details>
+
+        <details class="doc-item reveal" id="req-address-update" style="--i:2">
+          <summary>
+            <span class="doc-num" aria-hidden="true">03</span>
+            <span class="doc-title">Address Update<span class="te">చిరునామా మార్పు</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <div class="doc-group">
+              <p class="doc-group-title">Any one of the following</p>
+              <ul class="doc-checklist">
+                <li>E-Shram Card</li>
+                <li>Residency Certificate</li>
+                <li>Passport</li>
+                <li>Village Panchayat sign form</li>
+                <li>Registered / signed form (Gazetted signature)</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="doc-item reveal" id="req-name-correction" style="--i:3">
+          <summary>
+            <span class="doc-num" aria-hidden="true">04</span>
+            <span class="doc-title">Name Correction<span class="te">పేరు సవరణ</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <div class="doc-group">
+              <p class="doc-group-title">Surname change</p>
+              <ul class="doc-checklist">
+                <li>Marriage Certificate — through the Registrar Office</li>
+              </ul>
+            </div>
+            <div class="doc-group">
+              <p class="doc-group-title">Name correction (one or two letters)</p>
+              <ul class="doc-checklist">
+                <li>Residency Certificate</li>
+                <li>10th Class Memo</li>
+                <li>Job Card</li>
+                <li>Passport</li>
+              </ul>
+            </div>
+            <div class="doc-group">
+              <p class="doc-group-title">Total name correction</p>
+              <ul class="doc-checklist">
+                <li>Registered / signed form (Gazetted form)</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="doc-item reveal" id="req-dob-update" style="--i:4">
+          <summary>
+            <span class="doc-num" aria-hidden="true">05</span>
+            <span class="doc-title">Date of Birth Update<span class="te">పుట్టిన తేదీ సవరణ</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <table class="doc-table">
+              <thead>
+                <tr><th>Age group</th><th>Required document(s)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>6 – 18 years old</td><td>Birth Certificate (mandatory)</td></tr>
+                <tr><td>18+ years old</td><td>Birth Certificate, or 10th Class Memo</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <details class="doc-item reveal" id="req-child-aadhaar" style="--i:5">
+          <summary>
+            <span class="doc-num" aria-hidden="true">06</span>
+            <span class="doc-title">Child Aadhaar (0–5 &amp; 5–15)<span class="te">పిల్లల ఆధార్</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <div class="doc-group">
+              <p class="doc-group-title">0 – 5 years old</p>
+              <ul class="doc-checklist">
+                <li>Date of Birth Certificate</li>
+              </ul>
+              <p class="doc-note">Note: parents' details must match the Date of Birth Certificate.</p>
+            </div>
+            <div class="doc-group">
+              <p class="doc-group-title">5 – 15 years old</p>
+              <ul class="doc-checklist">
+                <li>Date of Birth Certificate, <em>or</em></li>
+                <li>Residency Certificate — for students studying at the school</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="doc-item reveal" id="req-biometric-update" style="--i:6">
+          <summary>
+            <span class="doc-num" aria-hidden="true">07</span>
+            <span class="doc-title">Biometric Update<span class="te">బయోమెట్రిక్ అప్‌డేట్</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <p class="doc-none">No documents needed.</p>
+          </div>
+        </details>
+
+        <details class="doc-item reveal" id="req-document-verification" style="--i:7">
+          <summary>
+            <span class="doc-num" aria-hidden="true">08</span>
+            <span class="doc-title">Document Verification<span class="te">డాక్యుమెంట్ వెరిఫికేషన్</span></span>
+            <svg class="doc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="doc-body">
+            <p class="doc-none">Bring the original documents used for your enrollment or last update, plus any document relevant to the change you're requesting. Call ahead if you'd like these confirmed before you visit.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section data-dark aria-labelledby="process-heading">
+    <div class="wrap section-pad">
+      <div class="section-head reveal">
+        <p class="eyebrow">How a visit works</p>
+        <h2 id="process-heading">Four steps. No repeat trips.</h2>
+        <p>The same process UIDAI centers follow — just closer to home, and walked through with you at each step.</p>
+      </div>
+
+      <ol class="process stagger">
+        <li class="step reveal" style="--i:0">
+          <span class="step-num" aria-hidden="true">01</span>
+          <h3>Walk in, or call ahead</h3>
+          <p>Visit the center directly, or ring 93916&nbsp;50805 first to confirm exactly which documents you'll need.</p>
+        </li>
+        <li class="step reveal" style="--i:1">
+          <span class="step-num" aria-hidden="true">02</span>
+          <h3>Share your details</h3>
+          <p>Your existing ID and supporting documents are checked and entered carefully, with nothing rushed.</p>
+        </li>
+        <li class="step reveal" style="--i:2">
+          <span class="step-num" aria-hidden="true">03</span>
+          <h3>Biometric capture</h3>
+          <p>Fingerprint and iris scans are recorded on certified equipment, following standard enrollment procedure.</p>
+        </li>
+        <li class="step reveal" style="--i:3">
+          <span class="step-num" aria-hidden="true">04</span>
+          <h3>Confirmation slip</h3>
+          <p>You leave with an acknowledgment slip and a clear idea of when your update will reflect.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section data-light aria-labelledby="about-heading">
+    <div class="wrap section-pad">
+      <div class="about-grid">
+        <div class="about-photo-wrap reveal-scale">
+          <div class="about-photo">
+            <img src="assets/operator-portrait.jpg" alt="Shiva Shankar Jalli, Aadhaar operator, at his Gandhasiri service center" loading="lazy" width="700" height="714">
+          </div>
+          <div class="about-badge">
+            <span class="n">8+</span>
+            <span class="l">services offered under one roof</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">About the center</p>
+          <h2 id="about-heading">Shiva Shankar Jalli</h2>
+          <p class="role">Aadhaar Operator · Gandhasiri, Mudhigonda Mandal</p>
+          <p class="lead">Serving the Gandhasiri community with dependable, judgment-free Aadhaar support — because identity paperwork shouldn't mean a long trip to the city or a day lost in a queue. Every enrollment and correction is handled personally, start to finish.</p>
+          <p class="about-tagline te">మీ సేవలో… మీ కోసం.</p>
+
+          <ul class="about-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Safe &amp; secure process</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Trusted, professional service</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Local — no travel to the city</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Every age group, incl. children</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section data-dark aria-labelledby="contact-heading">
+    <div class="wrap section-pad">
+      <div class="contact-panel reveal-scale">
+        <div class="aurora" aria-hidden="true"></div>
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">Visit or call</p>
+            <h2 id="contact-heading">మీ ఆధార్ సేవలు, మీ దగ్గరే.</h2>
+            <p>Come by the Gandhasiri center any day you need Aadhaar support — or call ahead and we'll tell you exactly what to bring.</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="tel:+919391650805">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call 93916 50805
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div>
+                <p class="t">Phone</p>
+                <p class="v"><a href="tel:+919391650805" class="tel">93916 50805</a></p>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="ic"><span class="map-pulse" aria-hidden="true"></span></span>
+              <div>
+                <p class="t">Center address</p>
+                <address class="v">Gandhasiri Village, Mudhigonda Mandal,<br>Khammam District, Telangana</address>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+              <div>
+                <p class="t">Hours</p>
+                <p class="v">Walk-ins welcome — call ahead to confirm timing</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true" style="width:28px;height:28px;font-size:11px;">SJ</span>
+        Aadhaar Seva Kendra, Gandhasiri
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#required-documents">Required Documents</a>
+        <a href="#about-heading">About</a>
+        <a href="#contact-heading">Contact</a>
+        <a href="tel:+919391650805">93916 50805</a>
+      </nav>
+    </div>
+    <p class="footer-bottom">Shiva Shankar Jalli — Aadhaar Operator · Gandhasiri Village, Mudhigonda Mandal, Khammam District, Telangana</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Auto-open the matching "Required documents" accordion item when
+  // navigated to via a service card link or footer/direct hash link
+  function openTargetDoc(){
+    var hash = window.location.hash;
+    if(!hash) return;
+    var el = document.querySelector(hash);
+    if(el && el.tagName === 'DETAILS' && !el.open){
+      el.open = true;
+    }
+  }
+  window.addEventListener('hashchange', openTargetDoc);
+  document.addEventListener('DOMContentLoaded', openTargetDoc);
+  // Handles same-hash clicks (hashchange won't fire if already on that hash)
+  document.querySelectorAll('a[href^="#req-"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      setTimeout(openTargetDoc, 0);
+    });
+  });
+
+  // Scroll-triggered reveal
+  var els = document.querySelectorAll('.reveal, .reveal-scale');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    },{ threshold:0.16, rootMargin:'0px 0px -8% 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // 3D tilt on hero ID card
+  var stage = document.getElementById('stage');
+  var card = document.getElementById('idCard');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(stage && card && !reduceMotion && window.matchMedia('(hover: hover)').matches){
+    stage.addEventListener('pointermove', function(e){
+      var r = stage.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width - 0.5;
+      var py = (e.clientY - r.top) / r.height - 0.5;
+      card.style.setProperty('--rx', (px * 22) + 'deg');
+      card.style.setProperty('--ry', (-py * 16) + 'deg');
+    });
+    stage.addEventListener('pointerleave', function(){
+      card.style.setProperty('--rx', '-14deg');
+      card.style.setProperty('--ry', '8deg');
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
